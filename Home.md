@@ -1,6 +1,6 @@
-Welcome to the FunSee wiki!
+### 欢迎来到FunSee世界
 
-# 简介
+## 简介
 由于过去业务开发的繁杂，旧架构的管理维护不便，所以诞生了FunSee。
 
 ## FunSee是什么
