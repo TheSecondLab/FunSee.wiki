@@ -12,8 +12,13 @@ FunSee的开发和设计中，我们遵循了‘约定优于配置’。
 
 ## 相关技术栈
 NodeJs
+
 Koa@2
+
 React@16
+
 Redux
+
 Redux-saga
+
 isomorphic-fetch
