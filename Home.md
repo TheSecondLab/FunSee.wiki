@@ -11,14 +11,9 @@ FunSee的开发和设计中，我们遵循了‘约定优于配置’。
 即使用FunSee开发的时候，须按照一套统一的约定来进行应用开发。当所有人都按照这样的约定进行开发后，将大大的减少团队内沟通的成本。甚至对于各个应用项目内，业务模块也将变得更方便迁移。
 
 ## 相关技术栈
-NodeJs
-
-Koa@2
-
-React@16
-
-Redux
-
-Redux-saga
-
+NodeJs  
+Koa@2  
+React@16  
+Redux  
+Redux-saga  
 isomorphic-fetch
