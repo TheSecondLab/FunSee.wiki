@@ -42,7 +42,7 @@ funsee会去约定的controller的文件夹下找`ctrlName.js`, 并且将该文�
 + filename: 改路由文件的文件名
 + path: 上述route对象中的一个属性。
 
-例子： 
+### 3. 例子： 
 ``` NodeJs
 // test.js
 module.exports = router => ([
