@@ -7,6 +7,9 @@
 ├── config   
 │   ├── funsee.< env >.js
 ...
+├── server   
+│   ├── middleware 
+...
 ...
 ```
 
