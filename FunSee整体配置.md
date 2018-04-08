@@ -32,7 +32,8 @@ funsee.production.js
  * config: {
  *   port<number>: node启动端口号
  *   middleware<array of optionObj>: 配置FunSee所使用的第三方中间件, optionObj如下
- *   customMiddleware<array of optionObj>: 配置FunSee所使用的自定义中间件, optionObj如下
+ *   customMiddleware<array of optionObj>: 配置FunSee所使用的自定义中间件, optionObj如下,
+ *   log<object>: object详细描述如下
  * }
  *
  * ------------------------------------------------------------------
@@ -48,3 +49,20 @@ funsee.production.js
  *
  */
 ```
+
++ Log配置
+该配置接受一个对象。以如下形式出现
+```
+{ <logLevel>: <options> }
+```
+其中logLevel可选范围如下, 从低到高排列。如果key不在下列范围内， 会被忽略
+1. silly
+2. debug
+3. verbose
+4. info
+5. warn
+6. error
+
+options可以接受字符串或者对象。
+1. string: 如果为字符串的话可以选择'console'或者'文件完整路径'
+2. object: 如果为对象， 请参照winstonjs的自定义对象（不推荐）
