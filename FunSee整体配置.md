@@ -50,7 +50,7 @@ funsee.production.js
  */
 ```
 
-+ Log配置
+#### Log配置
 该配置接受一个对象。以如下形式出现
 ```
 { <logLevel>: <options> }
@@ -66,3 +66,24 @@ funsee.production.js
 options可以接受字符串或者对象。
 1. string: 如果为字符串的话可以选择'console'或者'文件完整路径'
 2. object: 如果为对象， 请参照winstonjs的自定义对象（不推荐）
+
+##### example
+```
+module.exports = {
+  silly: 'console'
+  info: 'console',
+  debug: 'temp/filelog-error1.log'
+  error: { // 不推荐
+    name: 'test',
+    type: 'file',
+    filename: 'temp/filelog-error1.log',
+    json: false,
+    timestamp: () => Date.now(),
+    formatter: function(options) {
+      return options.timestamp() + ' ' +
+        (options.message ? options.message : '') +
+        (options.meta && Object.keys(options.meta).length ? '\n\t'+ JSON.stringify(options.meta) : '' );
+    }
+  }
+};
+```
